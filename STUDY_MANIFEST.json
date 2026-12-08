@@ -1,0 +1,23 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "e146",
+ "files": {
+  "release_checks.json": "838cf3b188c8df1d8f3547ac8f25e8e859f40a8cee104ce16d1d4cd66f229252",
+  "gates.json": "16ad930bab990169aaa902f38f9cb46e7d9d18ff08267ff8535c6d4a3cbdeafb",
+  "REVIEWER_KIT.md": "93b3268008c77b9ca276756ce9edee9f18c770eb4cf744346a772951f57f4fd5",
+  "MANIFEST.json": "d7856a5ef288f804f2e3d785575ae9ce75134145eef1ae760ea63f2a06f4a37b",
+  "evaluator_pubkey.txt": "c2d0d7337eea89b6fe02bf4ff49672236cc171b8b41c9b1dbf6235bf3ce95032",
+  "experiment_registry.json": "7d9b23ba11fe8162c9a516c901849ebea519be4c3687e622db976a4419e9272f",
+  "analysis.json": "d5405eddefc44147768c66c2e0e2b03f4a50d832ef129df5903cba190ee7c064",
+  "MERKLE_ROOT.txt": "c38e78b31cc6a2d6c99695cb12d23eecdec2fc032d47af0eeaa993c89c1eb3fb",
+  "replications/replications.json": "c9bfe03fac1a153e71979956612f0d33148dc042aae790cb4035fd79fcd140b5",
+  "rsi_candidates/lineages.json": "7216533c0a284be82cbc822bbb8e881a9212f459cd9a927c4c1bdda8f50bc118",
+  "docs/E146_FINAL_REPORT.md": "eea22fc415752a1798d147665172fbc27ff9435299ac8af4c1240f8b8e50d7a0",
+  "docs/E146_PREREGISTRATION.md": "a07023295bab4e6995705b4d3c70ae9daa40bb1fe77d242a7016f8b3d44d1959",
+  "negative_results/negative_and_inconclusive.json": "59ef085500a6d8a0b10ca83e8d3c39aee4276e701a9ee94704f1f5a13d7a5a1f",
+  "verification/reproduction.json": "a4b0250881cd125c7d05fba55a174bfba942647c751ac3781fc07f32b38e3e04",
+  "public_snapshots/e146-snapshot.json": "c9aa20535d62e9be08528bc669e04f9c91725dba6dcbcaa58806309946d6a75b",
+  "offline_verifier/verify_e146_offline.py": "e39b9d7510eec1bb69a7324350ff5155fe42150fdedb37c567695984904951de"
+ },
+ "count": 16
+}
